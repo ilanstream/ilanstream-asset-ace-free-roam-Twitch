@@ -1,0 +1,90 @@
+{
+  "fondUrl": {
+    "type": "text",
+    "label": "URL image Eifel",
+    "value": ""
+  },
+  "emblemeUrl": {
+    "type": "text",
+    "label": "URL logo",
+    "value": ""
+  },
+  "foretUrl": {
+    "type": "text",
+    "label": "URL audio forêt",
+    "value": ""
+  },
+  "pluieUrl": {
+    "type": "text",
+    "label": "URL audio pluie",
+    "value": ""
+  },
+  "eclairUrl": {
+    "type": "text",
+    "label": "URL audio intro",
+    "value": ""
+  },
+  "audioEnabled": {
+    "type": "checkbox",
+    "label": "Activer audio",
+    "value": true
+  },
+  "masterVolume": {
+    "type": "slider",
+    "label": "Volume master",
+    "value": 65,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "foretVolume": {
+    "type": "slider",
+    "label": "Volume foret",
+    "value": 85,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "pluieVolume": {
+    "type": "slider",
+    "label": "Volume pluie",
+    "value": 85,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "eclairVolume": {
+    "type": "slider",
+    "label": "Volume eclair",
+    "value": 65,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "musiqueUrl": {
+    "type": "text",
+    "label": "URL musique (MP3, facultatif)",
+    "value": ""
+  },
+  "musiqueVolume": {
+    "type": "slider",
+    "label": "Volume musique",
+    "value": 25,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  },
+  "contactUrl": {
+    "type": "text",
+    "label": "URL audio démarrage R34",
+    "value": ""
+  },
+  "contactVolume": {
+    "type": "slider",
+    "label": "Volume démarrage R34",
+    "value": 80,
+    "min": 0,
+    "max": 100,
+    "step": 1
+  }
+}

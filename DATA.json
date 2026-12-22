@@ -1,0 +1,16 @@
+{
+  "fondUrl": "",
+  "emblemeUrl": "",
+  "foretUrl": "",
+  "pluieUrl": "",
+  "eclairUrl": "",
+  "audioEnabled": true,
+  "masterVolume": 65,
+  "foretVolume": 85,
+  "pluieVolume": 85,
+  "eclairVolume": 65,
+  "musiqueUrl": "",
+  "musiqueVolume": 25,
+  "contactUrl": "",
+  "contactVolume": 80
+}

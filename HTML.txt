@@ -1,0 +1,15 @@
+
+<canvas id="vue" width="1920" height="1080" aria-label="IlanStream. Le live va commencer. Une Skyline GT-R R34 est arrêtée devant le panneau de bienvenue dans l’Eifel."></canvas>
+<button id="son" type="button" hidden>Activer le son</button>
+<section id="options" hidden>
+ <form id="fiche" aria-label="Réglages audio">
+  <header><div>ILANSTREAM <strong>/ AUDIO</strong></div><button id="fermer" type="button" aria-label="Fermer">×</button></header>
+  <p>Règle le mix avant de passer en direct. Cette fenêtre est visible à l’écran.</p>
+  <label><span>Fond de forêt</span><input id="foret" type="range" min="0" max="100"><output id="n_foret"></output></label>
+  <label><span>Pluie proche</span><input id="pluie" type="range" min="0" max="100"><output id="n_pluie"></output></label>
+  <label><span>Intro du logo</span><input id="eclair" type="range" min="0" max="100"><output id="n_eclair"></output></label>
+  <label><span>Départ de la R34</span><input id="contact" type="range" min="0" max="100"><output id="n_contact"></output></label>
+  <label>Couper tout le son de ce format<input id="muet" type="checkbox"></label>
+  <footer><button id="defaut" type="button">Réinitialiser</button><button id="ok" type="submit">Enregistrer</button></footer>
+ </form>
+</section>
